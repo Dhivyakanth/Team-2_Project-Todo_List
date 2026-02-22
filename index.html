@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wms"></div>
+
+<div class="dashboard">
+
+    <header>
+        <h1>🔥Productivity Dashboard</h1>
+
+        <div class="theme-switcher">
+            <button onclick="setTheme('light')">Light</button>
+            <button onclick="setTheme('dark')">Dark</button>
+            <button onclick="setTheme('blue')">Blue</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </header>
+
+    <div class="widgets">
+
+        <div class="card clock-card">
+            <h2>Current Time</h2>
+            <div id="clock"></div>
+        </div>
+
+ 
+        <div class="card task-card">
+            <h2>To-Do List</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput" placeholder="Enter new task...">
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <div class="task-stats">
+                Completed Tasks: <span id="completedCount">0</span>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
